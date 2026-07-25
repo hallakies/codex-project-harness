@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Learn"
+  short_description: "Record and retrieve durable project learnings"
+  default_prompt: "Use $harness-learn to record or find a project learning."

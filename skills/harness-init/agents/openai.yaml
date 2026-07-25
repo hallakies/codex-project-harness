@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Init"
+  short_description: "Initialize durable project guardrails"
+  default_prompt: "Use $harness-init to initialize this repository for Codex."

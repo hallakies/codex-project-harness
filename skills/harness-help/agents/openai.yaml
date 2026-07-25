@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Help"
+  short_description: "Inspect project state and suggest the next step"
+  default_prompt: "Use $harness-help to tell me the safest next project step."

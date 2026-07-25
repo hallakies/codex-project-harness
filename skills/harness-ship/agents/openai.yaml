@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Ship"
+  short_description: "Verify review commit push and release"
+  default_prompt: "Use $harness-ship to prepare and release the current changes."

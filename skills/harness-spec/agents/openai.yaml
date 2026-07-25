@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Spec"
+  short_description: "Turn an idea into an executable feature spec"
+  default_prompt: "Use $harness-spec to define the next feature before implementation."

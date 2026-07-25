@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Maintain"
+  short_description: "Audit and maintain project health safely"
+  default_prompt: "Use $harness-maintain to assess and improve this project health."

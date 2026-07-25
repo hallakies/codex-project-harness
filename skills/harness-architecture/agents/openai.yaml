@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Architecture"
+  short_description: "Choose simple reversible project architecture"
+  default_prompt: "Use $harness-architecture to make this design decision deliberately."

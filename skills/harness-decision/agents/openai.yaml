@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Decision"
+  short_description: "Record and retrieve architecture decisions"
+  default_prompt: "Use $harness-decision to record or inspect a project decision."

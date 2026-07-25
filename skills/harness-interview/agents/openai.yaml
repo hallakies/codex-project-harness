@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Interview"
+  short_description: "Define the project mission interactively"
+  default_prompt: "Use $harness-interview to define this project mission."

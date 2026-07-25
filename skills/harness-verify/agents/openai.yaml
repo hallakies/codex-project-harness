@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Verify"
+  short_description: "Run project checks and fix failures"
+  default_prompt: "Use $harness-verify to validate the current changes completely."

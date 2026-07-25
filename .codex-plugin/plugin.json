@@ -1,0 +1,37 @@
+{
+  "name": "codex-project-harness",
+  "version": "0.1.0",
+  "description": "A durable project-management, implementation, review, and release harness for Codex.",
+  "author": {
+    "name": "Joel"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "project-management",
+    "guardrails",
+    "skills",
+    "review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Project Harness",
+    "shortDescription": "Durable guardrails for every software project.",
+    "longDescription": "Plan, specify, implement, verify, review, learn, and ship with reusable Codex skills and deterministic project checks.",
+    "developerName": "Joel",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Project setup",
+      "Planning",
+      "Implementation",
+      "Verification",
+      "Review"
+    ],
+    "defaultPrompt": [
+      "Initialize this project with the Codex harness.",
+      "Turn my next feature into a verified implementation.",
+      "Review these changes and prepare them to ship."
+    ],
+    "brandColor": "#111827"
+  }
+}

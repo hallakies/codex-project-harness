@@ -1,0 +1,18 @@
+{
+  "description": "Codex Project Harness lifecycle reminders.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$PLUGIN_ROOT/scripts/post-edit-check.mjs\"",
+            "timeout": 10,
+            "statusMessage": "Checking project guardrails"
+          }
+        ]
+      }
+    ]
+  }
+}
